@@ -46,3 +46,9 @@
 - [Удалённая работа по городам](Графики/remote_work_by_city.html)
 - [Медианная зарплата по стажу](Графики/salary_by_experience.html)
 - [Логарифм возраста и границы выбросов](Графики/log_age_distribution.html)
+
+## Исходные данные
+
+[Скачать датасет HeadHunter (ZIP)](https://drive.google.com/file/d/1GY_cI31IdS48U5gt2jJFDpyKH1Y-vo9F/view)
+
+Распакуйте архив и положите CSV рядом с ноутбуком.
