@@ -17,3 +17,16 @@
    рядом с ноутбуком.
 2. Установите библиотеки: `python -m pip install pandas numpy matplotlib seaborn plotly ipykernel`.
 3. Откройте ноутбук и выполните все ячейки по порядку.
+
+## Графики
+
+- [Распределение стажа](Графики/experience_distribution.png)
+- [Распределение желаемой зарплаты](Графики/salary_distribution.png)
+- [Желаемая зарплата по образованию](Графики/salary_by_education.png)
+- [Желаемая зарплата по городам](Графики/salary_by_city.png)
+- [Желаемая зарплата по готовности к переезду и командировкам](Графики/salary_by_mobility.png)
+- [Тепловая карта зарплаты по возрасту и образованию](Графики/salary_by_age_and_education.png)
+- [Стаж и возраст соискателей](Графики/experience_vs_age.png)
+- [Удалённая работа по городам](Графики/remote_work_by_city.png)
+- [Желаемая зарплата по стажу](Графики/salary_by_experience.png)
+- [Распределение логарифма возраста и границы выбросов](Графики/log_age_distribution.png)
